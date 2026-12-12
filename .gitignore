@@ -1,0 +1,17 @@
+# Large raw image datasets & archives (exceed GitHub size limits)
+dataset/**/*.jpg
+dataset/**/*.jpeg
+dataset/**/*.png
+dataset/**/*.zip
+cleaned_dataset/
+
+# Trained model weights
+models/*.pth
+models/*.keras
+models/*.pt
+
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
