@@ -5,10 +5,8 @@ dataset/**/*.png
 dataset/**/*.zip
 cleaned_dataset/
 
-# Trained model weights
+# Large model weights (>100 MB GitHub limit)
 models/*.pth
-models/*.keras
-models/*.pt
 
 # Python / environment
 .venv/
